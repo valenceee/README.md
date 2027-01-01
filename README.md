@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=valenceee" alt="valenceee" /></a> </p>
 
-- 🔭 I’m currently working on **dinero**
+- 🔭 I’m currently working on **dinero**, a Spring Boot Offline Finance Tracker Project
 
 - 🌱 I’m currently learning **Spring Boot**
 
