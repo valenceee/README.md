@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=valenceee&label=Profile%20views&color=0e75b6&style=flat" alt="valenceee" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=valenceee" alt="valenceee" /></a> </p>
-
 - 🔭 I’m currently working on **dinero**, a Spring Boot Offline Finance Tracker Project
 
 - 🌱 I’m currently learning **Spring Boot**
